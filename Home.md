@@ -13,7 +13,15 @@ sr. no. |**structure**|**Union**|
 
 sr. no. |**Packed structure**|**Unpacked structure**|  
 |:--|:---------------------- | :-------------| 
-|1.|  |  |      
-|2.|  |   |   
-|3.|   |  |  
-|4.|   | + | 
+|1.|struct packed  keyword is used for define packed structure| struct keyword is used for define unpacked structure|      
+|2.|Smaller memory footprint because of single bit data declaration| Larger memory footprints because it includes all dataypes|   
+|3.|string datatype cannot be used and only packed datatypes and integer dataypes allowed| All datatypes can be used.|  
+|4.|It is used in RTL code because it can synthesis the code |It is not used in RTL code because it cannot synthesis by synthesis tool|   
+|5.|Entire structure packed together without memory gaps |Unpacked structure doesnot have a packing structure |      
+|6.|  |  |   
+
+
+
+
+
+
