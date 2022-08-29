@@ -1,5 +1,5 @@
 
-Difference between structure and union  
+**Difference between structure and union**
 
 sr. no. |**structure**|**Union**|  
 |:--|:---------------------- | :-------------| 
@@ -9,4 +9,11 @@ sr. no. |**structure**|**Union**|
 |4.| The value of element doesn't get changed when other elements change. | The element value will get changed  when other element value changes|  
 |5.| Structure variable size is same or greater than sum of elements| The size of union variable is same as the size of largest dataype|   
 
+**Difference of packed structure and Unpacked structure**  
 
+sr. no. |**Packed structure**|**Unpacked structure**|  
+|:--|:---------------------- | :-------------| 
+|1.|  |  |      
+|2.|  |   |   
+|3.|   |  |  
+|4.|   | + | 
