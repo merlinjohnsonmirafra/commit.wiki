@@ -12,7 +12,7 @@ sr. no. |**structure**|**Union**|
 ## Difference of packed structure and Unpacked structure 
 
 sr. no. |**Packed structure**|**Unpacked structure**|  
-|:--|:---------------------- | :-------------| 
+
 |1.|struct packed  keyword is used for define packed structure| struct keyword is used for define unpacked structure|      
 |2.|Smaller memory footprint because of single bit data declaration| Larger memory footprints because it includes all dataypes|   
 |3.|string datatype cannot be used and only packed datatypes and integer dataypes allowed| All datatypes can be used.|  
